@@ -16,6 +16,22 @@ class ServersTransformer extends AbstractServersTransformer
 {
 
     /**
+     * Secrets that must never leave the API. Stripped on every return path,
+     * including cache hits, because entries cached before this fix still
+     * contain the plaintext values.
+     */
+    private const HIDDEN_FIELDS = ['agent_api_key'];
+
+    private function stripSecrets(array $transformed): array
+    {
+        foreach (self::HIDDEN_FIELDS as $field) {
+            unset($transformed[$field]);
+        }
+
+        return $transformed;
+    }
+
+    /**
      * @param Servers $model
      *
      * @return array
@@ -27,7 +43,7 @@ class ServersTransformer extends AbstractServersTransformer
         );
 
         if(!$transformed) {
-            $transformed = parent::transform($model);
+            $transformed = $this->stripSecrets(parent::transform($model));
 
             Cache::set(
                 CacheHelper::getKey('Servers', $model->uuid, 'Transformed'),
@@ -35,6 +51,6 @@ class ServersTransformer extends AbstractServersTransformer
             );
         }
 
-        return $transformed;
+        return $this->stripSecrets($transformed);
     }
 }
