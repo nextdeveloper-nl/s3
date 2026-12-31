@@ -230,6 +230,8 @@ class BucketsService extends AbstractBucketsService
             );
         }
 
+        self::refuseWhileMarketplaceUsesBucket($model);
+
         $name     = $model->bucket_name;
         $serverId = $model->s3_server_id;
         $isWorm   = !empty($model->object_lock_enabled);
@@ -271,5 +273,31 @@ class BucketsService extends AbstractBucketsService
         }
 
         return true;
+    }
+
+    /**
+     * The product images of an account's markets live in its `marketplace-{account uuid}` bucket (leo4#1641).
+     * Deleting that bucket would break every product image, so it stays while the account has a market.
+     *
+     * @throws NotAllowedException
+     */
+    private static function refuseWhileMarketplaceUsesBucket(Buckets $bucket): void
+    {
+        $account = \NextDeveloper\IAM\Database\Models\Accounts::withoutGlobalScopes()->find($bucket->iam_account_id);
+
+        if (!$account || $bucket->bucket_name !== 'marketplace-' . $account->uuid) {
+            return;
+        }
+
+        $hasMarket = \NextDeveloper\Marketplace\Database\Models\Markets::withoutGlobalScopes()
+            ->where('iam_account_id', $account->id)
+            ->whereNull('deleted_at')
+            ->exists();
+
+        if ($hasMarket) {
+            throw new NotAllowedException(
+                'This bucket holds the product images of your markets. Delete your markets before you delete the bucket.'
+            );
+        }
     }
 }
