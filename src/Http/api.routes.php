@@ -6,10 +6,10 @@ Route::prefix('servers')->group(
         Route::get('/', 'Servers\ServersController@index');
         Route::get('/actions', 'Servers\ServersController@getActions');
 
-        Route::get('{s3_servers}/tags ', 'Servers\ServersController@tags');
-        Route::post('{s3_servers}/tags ', 'Servers\ServersController@saveTags');
-        Route::get('{s3_servers}/addresses ', 'Servers\ServersController@addresses');
-        Route::post('{s3_servers}/addresses ', 'Servers\ServersController@saveAddresses');
+        Route::get('{s3_servers}/tags', 'Servers\ServersController@tags');
+        Route::post('{s3_servers}/tags', 'Servers\ServersController@saveTags');
+        Route::get('{s3_servers}/addresses', 'Servers\ServersController@addresses');
+        Route::post('{s3_servers}/addresses', 'Servers\ServersController@saveAddresses');
 
         Route::get('/{s3_servers}/{subObjects}', 'Servers\ServersController@relatedObjects');
         Route::get('/{s3_servers}', 'Servers\ServersController@show');
@@ -33,10 +33,10 @@ Route::prefix('accounts')->group(
         Route::get('/', 'Accounts\AccountsController@index');
         Route::get('/actions', 'Accounts\AccountsController@getActions');
 
-        Route::get('{s3_accounts}/tags ', 'Accounts\AccountsController@tags');
-        Route::post('{s3_accounts}/tags ', 'Accounts\AccountsController@saveTags');
-        Route::get('{s3_accounts}/addresses ', 'Accounts\AccountsController@addresses');
-        Route::post('{s3_accounts}/addresses ', 'Accounts\AccountsController@saveAddresses');
+        Route::get('{s3_accounts}/tags', 'Accounts\AccountsController@tags');
+        Route::post('{s3_accounts}/tags', 'Accounts\AccountsController@saveTags');
+        Route::get('{s3_accounts}/addresses', 'Accounts\AccountsController@addresses');
+        Route::post('{s3_accounts}/addresses', 'Accounts\AccountsController@saveAddresses');
 
         Route::get('/{s3_accounts}/{subObjects}', 'Accounts\AccountsController@relatedObjects');
         Route::get('/{s3_accounts}', 'Accounts\AccountsController@show');
@@ -54,10 +54,10 @@ Route::prefix('access-keys')->group(
         Route::get('/', 'AccessKeys\AccessKeysController@index');
         Route::get('/actions', 'AccessKeys\AccessKeysController@getActions');
 
-        Route::get('{s3_access_keys}/tags ', 'AccessKeys\AccessKeysController@tags');
-        Route::post('{s3_access_keys}/tags ', 'AccessKeys\AccessKeysController@saveTags');
-        Route::get('{s3_access_keys}/addresses ', 'AccessKeys\AccessKeysController@addresses');
-        Route::post('{s3_access_keys}/addresses ', 'AccessKeys\AccessKeysController@saveAddresses');
+        Route::get('{s3_access_keys}/tags', 'AccessKeys\AccessKeysController@tags');
+        Route::post('{s3_access_keys}/tags', 'AccessKeys\AccessKeysController@saveTags');
+        Route::get('{s3_access_keys}/addresses', 'AccessKeys\AccessKeysController@addresses');
+        Route::post('{s3_access_keys}/addresses', 'AccessKeys\AccessKeysController@saveAddresses');
 
         Route::get('/{s3_access_keys}/{subObjects}', 'AccessKeys\AccessKeysController@relatedObjects');
         Route::get('/{s3_access_keys}', 'AccessKeys\AccessKeysController@show');
@@ -75,10 +75,10 @@ Route::prefix('buckets')->group(
         Route::get('/', 'Buckets\BucketsController@index');
         Route::get('/actions', 'Buckets\BucketsController@getActions');
 
-        Route::get('{s3_buckets}/tags ', 'Buckets\BucketsController@tags');
-        Route::post('{s3_buckets}/tags ', 'Buckets\BucketsController@saveTags');
-        Route::get('{s3_buckets}/addresses ', 'Buckets\BucketsController@addresses');
-        Route::post('{s3_buckets}/addresses ', 'Buckets\BucketsController@saveAddresses');
+        Route::get('{s3_buckets}/tags', 'Buckets\BucketsController@tags');
+        Route::post('{s3_buckets}/tags', 'Buckets\BucketsController@saveTags');
+        Route::get('{s3_buckets}/addresses', 'Buckets\BucketsController@addresses');
+        Route::post('{s3_buckets}/addresses', 'Buckets\BucketsController@saveAddresses');
 
         Route::get('/{s3_buckets}/{subObjects}', 'Buckets\BucketsController@relatedObjects');
         Route::get('/{s3_buckets}', 'Buckets\BucketsController@show');
@@ -96,10 +96,10 @@ Route::prefix('server-telemetry')->group(
         Route::get('/', 'ServerTelemetry\ServerTelemetryController@index');
         Route::get('/actions', 'ServerTelemetry\ServerTelemetryController@getActions');
 
-        Route::get('{s3_server_telemetry}/tags ', 'ServerTelemetry\ServerTelemetryController@tags');
-        Route::post('{s3_server_telemetry}/tags ', 'ServerTelemetry\ServerTelemetryController@saveTags');
-        Route::get('{s3_server_telemetry}/addresses ', 'ServerTelemetry\ServerTelemetryController@addresses');
-        Route::post('{s3_server_telemetry}/addresses ', 'ServerTelemetry\ServerTelemetryController@saveAddresses');
+        Route::get('{s3_server_telemetry}/tags', 'ServerTelemetry\ServerTelemetryController@tags');
+        Route::post('{s3_server_telemetry}/tags', 'ServerTelemetry\ServerTelemetryController@saveTags');
+        Route::get('{s3_server_telemetry}/addresses', 'ServerTelemetry\ServerTelemetryController@addresses');
+        Route::post('{s3_server_telemetry}/addresses', 'ServerTelemetry\ServerTelemetryController@saveAddresses');
 
         Route::get('/{s3_server_telemetry}/{subObjects}', 'ServerTelemetry\ServerTelemetryController@relatedObjects');
         Route::get('/{s3_server_telemetry}', 'ServerTelemetry\ServerTelemetryController@show');
@@ -117,10 +117,10 @@ Route::prefix('usage-snapshots')->group(
         Route::get('/', 'UsageSnapshots\UsageSnapshotsController@index');
         Route::get('/actions', 'UsageSnapshots\UsageSnapshotsController@getActions');
 
-        Route::get('{s3_usage_snapshots}/tags ', 'UsageSnapshots\UsageSnapshotsController@tags');
-        Route::post('{s3_usage_snapshots}/tags ', 'UsageSnapshots\UsageSnapshotsController@saveTags');
-        Route::get('{s3_usage_snapshots}/addresses ', 'UsageSnapshots\UsageSnapshotsController@addresses');
-        Route::post('{s3_usage_snapshots}/addresses ', 'UsageSnapshots\UsageSnapshotsController@saveAddresses');
+        Route::get('{s3_usage_snapshots}/tags', 'UsageSnapshots\UsageSnapshotsController@tags');
+        Route::post('{s3_usage_snapshots}/tags', 'UsageSnapshots\UsageSnapshotsController@saveTags');
+        Route::get('{s3_usage_snapshots}/addresses', 'UsageSnapshots\UsageSnapshotsController@addresses');
+        Route::post('{s3_usage_snapshots}/addresses', 'UsageSnapshots\UsageSnapshotsController@saveAddresses');
 
         Route::get('/{s3_usage_snapshots}/{subObjects}', 'UsageSnapshots\UsageSnapshotsController@relatedObjects');
         Route::get('/{s3_usage_snapshots}', 'UsageSnapshots\UsageSnapshotsController@show');
@@ -138,10 +138,10 @@ Route::prefix('bandwidth-monthlies')->group(
         Route::get('/', 'BandwidthMonthlies\BandwidthMonthliesController@index');
         Route::get('/actions', 'BandwidthMonthlies\BandwidthMonthliesController@getActions');
 
-        Route::get('{s3_bandwidth_monthlies}/tags ', 'BandwidthMonthlies\BandwidthMonthliesController@tags');
-        Route::post('{s3_bandwidth_monthlies}/tags ', 'BandwidthMonthlies\BandwidthMonthliesController@saveTags');
-        Route::get('{s3_bandwidth_monthlies}/addresses ', 'BandwidthMonthlies\BandwidthMonthliesController@addresses');
-        Route::post('{s3_bandwidth_monthlies}/addresses ', 'BandwidthMonthlies\BandwidthMonthliesController@saveAddresses');
+        Route::get('{s3_bandwidth_monthlies}/tags', 'BandwidthMonthlies\BandwidthMonthliesController@tags');
+        Route::post('{s3_bandwidth_monthlies}/tags', 'BandwidthMonthlies\BandwidthMonthliesController@saveTags');
+        Route::get('{s3_bandwidth_monthlies}/addresses', 'BandwidthMonthlies\BandwidthMonthliesController@addresses');
+        Route::post('{s3_bandwidth_monthlies}/addresses', 'BandwidthMonthlies\BandwidthMonthliesController@saveAddresses');
 
         Route::get('/{s3_bandwidth_monthlies}/{subObjects}', 'BandwidthMonthlies\BandwidthMonthliesController@relatedObjects');
         Route::get('/{s3_bandwidth_monthlies}', 'BandwidthMonthlies\BandwidthMonthliesController@show');
@@ -159,10 +159,10 @@ Route::prefix('notifications-sent')->group(
         Route::get('/', 'NotificationsSent\NotificationsSentController@index');
         Route::get('/actions', 'NotificationsSent\NotificationsSentController@getActions');
 
-        Route::get('{s3_notifications_sent}/tags ', 'NotificationsSent\NotificationsSentController@tags');
-        Route::post('{s3_notifications_sent}/tags ', 'NotificationsSent\NotificationsSentController@saveTags');
-        Route::get('{s3_notifications_sent}/addresses ', 'NotificationsSent\NotificationsSentController@addresses');
-        Route::post('{s3_notifications_sent}/addresses ', 'NotificationsSent\NotificationsSentController@saveAddresses');
+        Route::get('{s3_notifications_sent}/tags', 'NotificationsSent\NotificationsSentController@tags');
+        Route::post('{s3_notifications_sent}/tags', 'NotificationsSent\NotificationsSentController@saveTags');
+        Route::get('{s3_notifications_sent}/addresses', 'NotificationsSent\NotificationsSentController@addresses');
+        Route::post('{s3_notifications_sent}/addresses', 'NotificationsSent\NotificationsSentController@saveAddresses');
 
         Route::get('/{s3_notifications_sent}/{subObjects}', 'NotificationsSent\NotificationsSentController@relatedObjects');
         Route::get('/{s3_notifications_sent}', 'NotificationsSent\NotificationsSentController@show');
@@ -180,10 +180,10 @@ Route::prefix('audit-logs')->group(
         Route::get('/', 'AuditLogs\AuditLogsController@index');
         Route::get('/actions', 'AuditLogs\AuditLogsController@getActions');
 
-        Route::get('{s3_audit_logs}/tags ', 'AuditLogs\AuditLogsController@tags');
-        Route::post('{s3_audit_logs}/tags ', 'AuditLogs\AuditLogsController@saveTags');
-        Route::get('{s3_audit_logs}/addresses ', 'AuditLogs\AuditLogsController@addresses');
-        Route::post('{s3_audit_logs}/addresses ', 'AuditLogs\AuditLogsController@saveAddresses');
+        Route::get('{s3_audit_logs}/tags', 'AuditLogs\AuditLogsController@tags');
+        Route::post('{s3_audit_logs}/tags', 'AuditLogs\AuditLogsController@saveTags');
+        Route::get('{s3_audit_logs}/addresses', 'AuditLogs\AuditLogsController@addresses');
+        Route::post('{s3_audit_logs}/addresses', 'AuditLogs\AuditLogsController@saveAddresses');
 
         Route::get('/{s3_audit_logs}/{subObjects}', 'AuditLogs\AuditLogsController@relatedObjects');
         Route::get('/{s3_audit_logs}', 'AuditLogs\AuditLogsController@show');
@@ -201,10 +201,10 @@ Route::prefix('webhooks')->group(
         Route::get('/', 'Webhooks\WebhooksController@index');
         Route::get('/actions', 'Webhooks\WebhooksController@getActions');
 
-        Route::get('{s3_webhooks}/tags ', 'Webhooks\WebhooksController@tags');
-        Route::post('{s3_webhooks}/tags ', 'Webhooks\WebhooksController@saveTags');
-        Route::get('{s3_webhooks}/addresses ', 'Webhooks\WebhooksController@addresses');
-        Route::post('{s3_webhooks}/addresses ', 'Webhooks\WebhooksController@saveAddresses');
+        Route::get('{s3_webhooks}/tags', 'Webhooks\WebhooksController@tags');
+        Route::post('{s3_webhooks}/tags', 'Webhooks\WebhooksController@saveTags');
+        Route::get('{s3_webhooks}/addresses', 'Webhooks\WebhooksController@addresses');
+        Route::post('{s3_webhooks}/addresses', 'Webhooks\WebhooksController@saveAddresses');
 
         Route::get('/{s3_webhooks}/{subObjects}', 'Webhooks\WebhooksController@relatedObjects');
         Route::get('/{s3_webhooks}', 'Webhooks\WebhooksController@show');
@@ -222,10 +222,10 @@ Route::prefix('webhook-deliveries')->group(
         Route::get('/', 'WebhookDeliveries\WebhookDeliveriesController@index');
         Route::get('/actions', 'WebhookDeliveries\WebhookDeliveriesController@getActions');
 
-        Route::get('{s3_webhook_deliveries}/tags ', 'WebhookDeliveries\WebhookDeliveriesController@tags');
-        Route::post('{s3_webhook_deliveries}/tags ', 'WebhookDeliveries\WebhookDeliveriesController@saveTags');
-        Route::get('{s3_webhook_deliveries}/addresses ', 'WebhookDeliveries\WebhookDeliveriesController@addresses');
-        Route::post('{s3_webhook_deliveries}/addresses ', 'WebhookDeliveries\WebhookDeliveriesController@saveAddresses');
+        Route::get('{s3_webhook_deliveries}/tags', 'WebhookDeliveries\WebhookDeliveriesController@tags');
+        Route::post('{s3_webhook_deliveries}/tags', 'WebhookDeliveries\WebhookDeliveriesController@saveTags');
+        Route::get('{s3_webhook_deliveries}/addresses', 'WebhookDeliveries\WebhookDeliveriesController@addresses');
+        Route::post('{s3_webhook_deliveries}/addresses', 'WebhookDeliveries\WebhookDeliveriesController@saveAddresses');
 
         Route::get('/{s3_webhook_deliveries}/{subObjects}', 'WebhookDeliveries\WebhookDeliveriesController@relatedObjects');
         Route::get('/{s3_webhook_deliveries}', 'WebhookDeliveries\WebhookDeliveriesController@show');
@@ -243,10 +243,10 @@ Route::prefix('multipart-uploads')->group(
         Route::get('/', 'MultipartUploads\MultipartUploadsController@index');
         Route::get('/actions', 'MultipartUploads\MultipartUploadsController@getActions');
 
-        Route::get('{s3_multipart_uploads}/tags ', 'MultipartUploads\MultipartUploadsController@tags');
-        Route::post('{s3_multipart_uploads}/tags ', 'MultipartUploads\MultipartUploadsController@saveTags');
-        Route::get('{s3_multipart_uploads}/addresses ', 'MultipartUploads\MultipartUploadsController@addresses');
-        Route::post('{s3_multipart_uploads}/addresses ', 'MultipartUploads\MultipartUploadsController@saveAddresses');
+        Route::get('{s3_multipart_uploads}/tags', 'MultipartUploads\MultipartUploadsController@tags');
+        Route::post('{s3_multipart_uploads}/tags', 'MultipartUploads\MultipartUploadsController@saveTags');
+        Route::get('{s3_multipart_uploads}/addresses', 'MultipartUploads\MultipartUploadsController@addresses');
+        Route::post('{s3_multipart_uploads}/addresses', 'MultipartUploads\MultipartUploadsController@saveAddresses');
 
         Route::get('/{s3_multipart_uploads}/{subObjects}', 'MultipartUploads\MultipartUploadsController@relatedObjects');
         Route::get('/{s3_multipart_uploads}', 'MultipartUploads\MultipartUploadsController@show');
@@ -264,10 +264,10 @@ Route::prefix('worm-commitments')->group(
         Route::get('/', 'WormCommitments\WormCommitmentsController@index');
         Route::get('/actions', 'WormCommitments\WormCommitmentsController@getActions');
 
-        Route::get('{s3_worm_commitments}/tags ', 'WormCommitments\WormCommitmentsController@tags');
-        Route::post('{s3_worm_commitments}/tags ', 'WormCommitments\WormCommitmentsController@saveTags');
-        Route::get('{s3_worm_commitments}/addresses ', 'WormCommitments\WormCommitmentsController@addresses');
-        Route::post('{s3_worm_commitments}/addresses ', 'WormCommitments\WormCommitmentsController@saveAddresses');
+        Route::get('{s3_worm_commitments}/tags', 'WormCommitments\WormCommitmentsController@tags');
+        Route::post('{s3_worm_commitments}/tags', 'WormCommitments\WormCommitmentsController@saveTags');
+        Route::get('{s3_worm_commitments}/addresses', 'WormCommitments\WormCommitmentsController@addresses');
+        Route::post('{s3_worm_commitments}/addresses', 'WormCommitments\WormCommitmentsController@saveAddresses');
 
         Route::get('/{s3_worm_commitments}/{subObjects}', 'WormCommitments\WormCommitmentsController@relatedObjects');
         Route::get('/{s3_worm_commitments}', 'WormCommitments\WormCommitmentsController@show');
@@ -285,10 +285,10 @@ Route::prefix('deposit-ledgers')->group(
         Route::get('/', 'DepositLedgers\DepositLedgersController@index');
         Route::get('/actions', 'DepositLedgers\DepositLedgersController@getActions');
 
-        Route::get('{s3_deposit_ledgers}/tags ', 'DepositLedgers\DepositLedgersController@tags');
-        Route::post('{s3_deposit_ledgers}/tags ', 'DepositLedgers\DepositLedgersController@saveTags');
-        Route::get('{s3_deposit_ledgers}/addresses ', 'DepositLedgers\DepositLedgersController@addresses');
-        Route::post('{s3_deposit_ledgers}/addresses ', 'DepositLedgers\DepositLedgersController@saveAddresses');
+        Route::get('{s3_deposit_ledgers}/tags', 'DepositLedgers\DepositLedgersController@tags');
+        Route::post('{s3_deposit_ledgers}/tags', 'DepositLedgers\DepositLedgersController@saveTags');
+        Route::get('{s3_deposit_ledgers}/addresses', 'DepositLedgers\DepositLedgersController@addresses');
+        Route::post('{s3_deposit_ledgers}/addresses', 'DepositLedgers\DepositLedgersController@saveAddresses');
 
         Route::get('/{s3_deposit_ledgers}/{subObjects}', 'DepositLedgers\DepositLedgersController@relatedObjects');
         Route::get('/{s3_deposit_ledgers}', 'DepositLedgers\DepositLedgersController@show');
@@ -306,10 +306,10 @@ Route::prefix('buckets-perspective')->group(
         Route::get('/', 'BucketsPerspective\BucketsPerspectiveController@index');
         Route::get('/actions', 'BucketsPerspective\BucketsPerspectiveController@getActions');
 
-        Route::get('{s3_buckets_perspective}/tags ', 'BucketsPerspective\BucketsPerspectiveController@tags');
-        Route::post('{s3_buckets_perspective}/tags ', 'BucketsPerspective\BucketsPerspectiveController@saveTags');
-        Route::get('{s3_buckets_perspective}/addresses ', 'BucketsPerspective\BucketsPerspectiveController@addresses');
-        Route::post('{s3_buckets_perspective}/addresses ', 'BucketsPerspective\BucketsPerspectiveController@saveAddresses');
+        Route::get('{s3_buckets_perspective}/tags', 'BucketsPerspective\BucketsPerspectiveController@tags');
+        Route::post('{s3_buckets_perspective}/tags', 'BucketsPerspective\BucketsPerspectiveController@saveTags');
+        Route::get('{s3_buckets_perspective}/addresses', 'BucketsPerspective\BucketsPerspectiveController@addresses');
+        Route::post('{s3_buckets_perspective}/addresses', 'BucketsPerspective\BucketsPerspectiveController@saveAddresses');
 
         Route::get('/{s3_buckets_perspective}/{subObjects}', 'BucketsPerspective\BucketsPerspectiveController@relatedObjects');
         Route::get('/{s3_buckets_perspective}', 'BucketsPerspective\BucketsPerspectiveController@show');
@@ -327,10 +327,10 @@ Route::prefix('access-keys-perspective')->group(
         Route::get('/', 'AccessKeysPerspective\AccessKeysPerspectiveController@index');
         Route::get('/actions', 'AccessKeysPerspective\AccessKeysPerspectiveController@getActions');
 
-        Route::get('{s3_access_keys_perspective}/tags ', 'AccessKeysPerspective\AccessKeysPerspectiveController@tags');
-        Route::post('{s3_access_keys_perspective}/tags ', 'AccessKeysPerspective\AccessKeysPerspectiveController@saveTags');
-        Route::get('{s3_access_keys_perspective}/addresses ', 'AccessKeysPerspective\AccessKeysPerspectiveController@addresses');
-        Route::post('{s3_access_keys_perspective}/addresses ', 'AccessKeysPerspective\AccessKeysPerspectiveController@saveAddresses');
+        Route::get('{s3_access_keys_perspective}/tags', 'AccessKeysPerspective\AccessKeysPerspectiveController@tags');
+        Route::post('{s3_access_keys_perspective}/tags', 'AccessKeysPerspective\AccessKeysPerspectiveController@saveTags');
+        Route::get('{s3_access_keys_perspective}/addresses', 'AccessKeysPerspective\AccessKeysPerspectiveController@addresses');
+        Route::post('{s3_access_keys_perspective}/addresses', 'AccessKeysPerspective\AccessKeysPerspectiveController@saveAddresses');
 
         Route::get('/{s3_access_keys_perspective}/{subObjects}', 'AccessKeysPerspective\AccessKeysPerspectiveController@relatedObjects');
         Route::get('/{s3_access_keys_perspective}', 'AccessKeysPerspective\AccessKeysPerspectiveController@show');
@@ -348,10 +348,10 @@ Route::prefix('account-stats')->group(
         Route::get('/', 'AccountStats\AccountStatsController@index');
         Route::get('/actions', 'AccountStats\AccountStatsController@getActions');
 
-        Route::get('{s3_account_stats}/tags ', 'AccountStats\AccountStatsController@tags');
-        Route::post('{s3_account_stats}/tags ', 'AccountStats\AccountStatsController@saveTags');
-        Route::get('{s3_account_stats}/addresses ', 'AccountStats\AccountStatsController@addresses');
-        Route::post('{s3_account_stats}/addresses ', 'AccountStats\AccountStatsController@saveAddresses');
+        Route::get('{s3_account_stats}/tags', 'AccountStats\AccountStatsController@tags');
+        Route::post('{s3_account_stats}/tags', 'AccountStats\AccountStatsController@saveTags');
+        Route::get('{s3_account_stats}/addresses', 'AccountStats\AccountStatsController@addresses');
+        Route::post('{s3_account_stats}/addresses', 'AccountStats\AccountStatsController@saveAddresses');
 
         Route::get('/{s3_account_stats}/{subObjects}', 'AccountStats\AccountStatsController@relatedObjects');
         Route::get('/{s3_account_stats}', 'AccountStats\AccountStatsController@show');
@@ -369,10 +369,10 @@ Route::prefix('accounts-perspective')->group(
         Route::get('/', 'AccountsPerspective\AccountsPerspectiveController@index');
         Route::get('/actions', 'AccountsPerspective\AccountsPerspectiveController@getActions');
 
-        Route::get('{s3_accounts_perspective}/tags ', 'AccountsPerspective\AccountsPerspectiveController@tags');
-        Route::post('{s3_accounts_perspective}/tags ', 'AccountsPerspective\AccountsPerspectiveController@saveTags');
-        Route::get('{s3_accounts_perspective}/addresses ', 'AccountsPerspective\AccountsPerspectiveController@addresses');
-        Route::post('{s3_accounts_perspective}/addresses ', 'AccountsPerspective\AccountsPerspectiveController@saveAddresses');
+        Route::get('{s3_accounts_perspective}/tags', 'AccountsPerspective\AccountsPerspectiveController@tags');
+        Route::post('{s3_accounts_perspective}/tags', 'AccountsPerspective\AccountsPerspectiveController@saveTags');
+        Route::get('{s3_accounts_perspective}/addresses', 'AccountsPerspective\AccountsPerspectiveController@addresses');
+        Route::post('{s3_accounts_perspective}/addresses', 'AccountsPerspective\AccountsPerspectiveController@saveAddresses');
 
         Route::get('/{s3_accounts_perspective}/{subObjects}', 'AccountsPerspective\AccountsPerspectiveController@relatedObjects');
         Route::get('/{s3_accounts_perspective}', 'AccountsPerspective\AccountsPerspectiveController@show');
@@ -390,10 +390,10 @@ Route::prefix('server-capacity-stats')->group(
         Route::get('/', 'ServerCapacityStats\ServerCapacityStatsController@index');
         Route::get('/actions', 'ServerCapacityStats\ServerCapacityStatsController@getActions');
 
-        Route::get('{s3_server_capacity_stats}/tags ', 'ServerCapacityStats\ServerCapacityStatsController@tags');
-        Route::post('{s3_server_capacity_stats}/tags ', 'ServerCapacityStats\ServerCapacityStatsController@saveTags');
-        Route::get('{s3_server_capacity_stats}/addresses ', 'ServerCapacityStats\ServerCapacityStatsController@addresses');
-        Route::post('{s3_server_capacity_stats}/addresses ', 'ServerCapacityStats\ServerCapacityStatsController@saveAddresses');
+        Route::get('{s3_server_capacity_stats}/tags', 'ServerCapacityStats\ServerCapacityStatsController@tags');
+        Route::post('{s3_server_capacity_stats}/tags', 'ServerCapacityStats\ServerCapacityStatsController@saveTags');
+        Route::get('{s3_server_capacity_stats}/addresses', 'ServerCapacityStats\ServerCapacityStatsController@addresses');
+        Route::post('{s3_server_capacity_stats}/addresses', 'ServerCapacityStats\ServerCapacityStatsController@saveAddresses');
 
         Route::get('/{s3_server_capacity_stats}/{subObjects}', 'ServerCapacityStats\ServerCapacityStatsController@relatedObjects');
         Route::get('/{s3_server_capacity_stats}', 'ServerCapacityStats\ServerCapacityStatsController@show');
@@ -411,10 +411,10 @@ Route::prefix('servers-perspective')->group(
         Route::get('/', 'ServersPerspective\ServersPerspectiveController@index');
         Route::get('/actions', 'ServersPerspective\ServersPerspectiveController@getActions');
 
-        Route::get('{s3_servers_perspective}/tags ', 'ServersPerspective\ServersPerspectiveController@tags');
-        Route::post('{s3_servers_perspective}/tags ', 'ServersPerspective\ServersPerspectiveController@saveTags');
-        Route::get('{s3_servers_perspective}/addresses ', 'ServersPerspective\ServersPerspectiveController@addresses');
-        Route::post('{s3_servers_perspective}/addresses ', 'ServersPerspective\ServersPerspectiveController@saveAddresses');
+        Route::get('{s3_servers_perspective}/tags', 'ServersPerspective\ServersPerspectiveController@tags');
+        Route::post('{s3_servers_perspective}/tags', 'ServersPerspective\ServersPerspectiveController@saveTags');
+        Route::get('{s3_servers_perspective}/addresses', 'ServersPerspective\ServersPerspectiveController@addresses');
+        Route::post('{s3_servers_perspective}/addresses', 'ServersPerspective\ServersPerspectiveController@saveAddresses');
 
         Route::get('/{s3_servers_perspective}/{subObjects}', 'ServersPerspective\ServersPerspectiveController@relatedObjects');
         Route::get('/{s3_servers_perspective}', 'ServersPerspective\ServersPerspectiveController@show');
@@ -432,10 +432,10 @@ Route::prefix('usage-daily-stats')->group(
         Route::get('/', 'UsageDailyStats\UsageDailyStatsController@index');
         Route::get('/actions', 'UsageDailyStats\UsageDailyStatsController@getActions');
 
-        Route::get('{s3_usage_daily_stats}/tags ', 'UsageDailyStats\UsageDailyStatsController@tags');
-        Route::post('{s3_usage_daily_stats}/tags ', 'UsageDailyStats\UsageDailyStatsController@saveTags');
-        Route::get('{s3_usage_daily_stats}/addresses ', 'UsageDailyStats\UsageDailyStatsController@addresses');
-        Route::post('{s3_usage_daily_stats}/addresses ', 'UsageDailyStats\UsageDailyStatsController@saveAddresses');
+        Route::get('{s3_usage_daily_stats}/tags', 'UsageDailyStats\UsageDailyStatsController@tags');
+        Route::post('{s3_usage_daily_stats}/tags', 'UsageDailyStats\UsageDailyStatsController@saveTags');
+        Route::get('{s3_usage_daily_stats}/addresses', 'UsageDailyStats\UsageDailyStatsController@addresses');
+        Route::post('{s3_usage_daily_stats}/addresses', 'UsageDailyStats\UsageDailyStatsController@saveAddresses');
 
         Route::get('/{s3_usage_daily_stats}/{subObjects}', 'UsageDailyStats\UsageDailyStatsController@relatedObjects');
         Route::get('/{s3_usage_daily_stats}', 'UsageDailyStats\UsageDailyStatsController@show');
@@ -453,10 +453,10 @@ Route::prefix('worm-expiring-perspective')->group(
         Route::get('/', 'WormExpiringPerspective\WormExpiringPerspectiveController@index');
         Route::get('/actions', 'WormExpiringPerspective\WormExpiringPerspectiveController@getActions');
 
-        Route::get('{s3_worm_expiring_perspective}/tags ', 'WormExpiringPerspective\WormExpiringPerspectiveController@tags');
-        Route::post('{s3_worm_expiring_perspective}/tags ', 'WormExpiringPerspective\WormExpiringPerspectiveController@saveTags');
-        Route::get('{s3_worm_expiring_perspective}/addresses ', 'WormExpiringPerspective\WormExpiringPerspectiveController@addresses');
-        Route::post('{s3_worm_expiring_perspective}/addresses ', 'WormExpiringPerspective\WormExpiringPerspectiveController@saveAddresses');
+        Route::get('{s3_worm_expiring_perspective}/tags', 'WormExpiringPerspective\WormExpiringPerspectiveController@tags');
+        Route::post('{s3_worm_expiring_perspective}/tags', 'WormExpiringPerspective\WormExpiringPerspectiveController@saveTags');
+        Route::get('{s3_worm_expiring_perspective}/addresses', 'WormExpiringPerspective\WormExpiringPerspectiveController@addresses');
+        Route::post('{s3_worm_expiring_perspective}/addresses', 'WormExpiringPerspective\WormExpiringPerspectiveController@saveAddresses');
 
         Route::get('/{s3_worm_expiring_perspective}/{subObjects}', 'WormExpiringPerspective\WormExpiringPerspectiveController@relatedObjects');
         Route::get('/{s3_worm_expiring_perspective}', 'WormExpiringPerspective\WormExpiringPerspectiveController@show');
@@ -474,10 +474,10 @@ Route::prefix('quota-alerts-perspective')->group(
         Route::get('/', 'QuotaAlertsPerspective\QuotaAlertsPerspectiveController@index');
         Route::get('/actions', 'QuotaAlertsPerspective\QuotaAlertsPerspectiveController@getActions');
 
-        Route::get('{s3_quota_alerts_perspective}/tags ', 'QuotaAlertsPerspective\QuotaAlertsPerspectiveController@tags');
-        Route::post('{s3_quota_alerts_perspective}/tags ', 'QuotaAlertsPerspective\QuotaAlertsPerspectiveController@saveTags');
-        Route::get('{s3_quota_alerts_perspective}/addresses ', 'QuotaAlertsPerspective\QuotaAlertsPerspectiveController@addresses');
-        Route::post('{s3_quota_alerts_perspective}/addresses ', 'QuotaAlertsPerspective\QuotaAlertsPerspectiveController@saveAddresses');
+        Route::get('{s3_quota_alerts_perspective}/tags', 'QuotaAlertsPerspective\QuotaAlertsPerspectiveController@tags');
+        Route::post('{s3_quota_alerts_perspective}/tags', 'QuotaAlertsPerspective\QuotaAlertsPerspectiveController@saveTags');
+        Route::get('{s3_quota_alerts_perspective}/addresses', 'QuotaAlertsPerspective\QuotaAlertsPerspectiveController@addresses');
+        Route::post('{s3_quota_alerts_perspective}/addresses', 'QuotaAlertsPerspective\QuotaAlertsPerspectiveController@saveAddresses');
 
         Route::get('/{s3_quota_alerts_perspective}/{subObjects}', 'QuotaAlertsPerspective\QuotaAlertsPerspectiveController@relatedObjects');
         Route::get('/{s3_quota_alerts_perspective}', 'QuotaAlertsPerspective\QuotaAlertsPerspectiveController@show');
@@ -495,10 +495,10 @@ Route::prefix('backup-agents')->group(
         Route::get('/', 'BackupAgents\BackupAgentsController@index');
         Route::get('/actions', 'BackupAgents\BackupAgentsController@getActions');
 
-        Route::get('{s3_backup_agents}/tags ', 'BackupAgents\BackupAgentsController@tags');
-        Route::post('{s3_backup_agents}/tags ', 'BackupAgents\BackupAgentsController@saveTags');
-        Route::get('{s3_backup_agents}/addresses ', 'BackupAgents\BackupAgentsController@addresses');
-        Route::post('{s3_backup_agents}/addresses ', 'BackupAgents\BackupAgentsController@saveAddresses');
+        Route::get('{s3_backup_agents}/tags', 'BackupAgents\BackupAgentsController@tags');
+        Route::post('{s3_backup_agents}/tags', 'BackupAgents\BackupAgentsController@saveTags');
+        Route::get('{s3_backup_agents}/addresses', 'BackupAgents\BackupAgentsController@addresses');
+        Route::post('{s3_backup_agents}/addresses', 'BackupAgents\BackupAgentsController@saveAddresses');
 
         Route::get('/{s3_backup_agents}/{subObjects}', 'BackupAgents\BackupAgentsController@relatedObjects');
         Route::get('/{s3_backup_agents}', 'BackupAgents\BackupAgentsController@show');
@@ -518,10 +518,10 @@ Route::prefix('backup-jobs')->group(
         Route::get('/', 'BackupJobs\BackupJobsController@index');
         Route::get('/actions', 'BackupJobs\BackupJobsController@getActions');
 
-        Route::get('{s3_backup_jobs}/tags ', 'BackupJobs\BackupJobsController@tags');
-        Route::post('{s3_backup_jobs}/tags ', 'BackupJobs\BackupJobsController@saveTags');
-        Route::get('{s3_backup_jobs}/addresses ', 'BackupJobs\BackupJobsController@addresses');
-        Route::post('{s3_backup_jobs}/addresses ', 'BackupJobs\BackupJobsController@saveAddresses');
+        Route::get('{s3_backup_jobs}/tags', 'BackupJobs\BackupJobsController@tags');
+        Route::post('{s3_backup_jobs}/tags', 'BackupJobs\BackupJobsController@saveTags');
+        Route::get('{s3_backup_jobs}/addresses', 'BackupJobs\BackupJobsController@addresses');
+        Route::post('{s3_backup_jobs}/addresses', 'BackupJobs\BackupJobsController@saveAddresses');
 
         Route::get('/{s3_backup_jobs}/{subObjects}', 'BackupJobs\BackupJobsController@relatedObjects');
         Route::get('/{s3_backup_jobs}', 'BackupJobs\BackupJobsController@show');
@@ -585,10 +585,10 @@ Route::prefix('bandwidth-monthlies')->group(
         Route::get('/', 'BandwidthMonthlies\BandwidthMonthliesController@index');
         Route::get('/actions', 'BandwidthMonthlies\BandwidthMonthliesController@getActions');
 
-        Route::get('{s3_bandwidth_monthlies}/tags ', 'BandwidthMonthlies\BandwidthMonthliesController@tags');
-        Route::post('{s3_bandwidth_monthlies}/tags ', 'BandwidthMonthlies\BandwidthMonthliesController@saveTags');
-        Route::get('{s3_bandwidth_monthlies}/addresses ', 'BandwidthMonthlies\BandwidthMonthliesController@addresses');
-        Route::post('{s3_bandwidth_monthlies}/addresses ', 'BandwidthMonthlies\BandwidthMonthliesController@saveAddresses');
+        Route::get('{s3_bandwidth_monthlies}/tags', 'BandwidthMonthlies\BandwidthMonthliesController@tags');
+        Route::post('{s3_bandwidth_monthlies}/tags', 'BandwidthMonthlies\BandwidthMonthliesController@saveTags');
+        Route::get('{s3_bandwidth_monthlies}/addresses', 'BandwidthMonthlies\BandwidthMonthliesController@addresses');
+        Route::post('{s3_bandwidth_monthlies}/addresses', 'BandwidthMonthlies\BandwidthMonthliesController@saveAddresses');
 
         Route::get('/{s3_bandwidth_monthlies}/{subObjects}', 'BandwidthMonthlies\BandwidthMonthliesController@relatedObjects');
         Route::get('/{s3_bandwidth_monthlies}', 'BandwidthMonthlies\BandwidthMonthliesController@show');
